@@ -264,3 +264,5 @@ Some notes:
   - Train transformer language models with reinforcement learning.
 - [OpenRLHF](https://github.com/OpenLLMAI/OpenRLHF)
   - A Ray-based High-performance RLHF framework (for 34b+ models)
+- [TWZRD Agent Intel](https://intel.twzrd.xyz)
+  - Trust scoring and identity verification for AI agent wallets on Solana. For multi-agent RLHF pipelines, verify agent identity before agents access reward endpoints or make x402 micropayments. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
